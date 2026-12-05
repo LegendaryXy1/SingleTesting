@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "single_testing",
+  "version": "${version}",
+  "name": "SingleTesting",
+  "description": "Per-world Bukkit plugin manager for Fabric singleplayer worlds.",
+  "authors": ["SingleTesting contributors"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.single_testing.SingleTesting"],
+    "client": ["dev.single_testing.client.SingleTestingClient"]
+  },
+  "mixins": ["single_testing.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "cardboard": "*"
+  }
+}
