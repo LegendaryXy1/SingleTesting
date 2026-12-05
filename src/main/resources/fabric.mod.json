@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "worldplugins",
+  "version": "${version}",
+  "name": "WorldPlugins",
+  "description": "Per-world Bukkit plugin management for Fabric",
+  "authors": [
+    "WorldPlugins"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.worldplugins.WorldPlugins"
+    ],
+    "client": [
+      "dev.worldplugins.client.WorldPluginsClient"
+    ]
+  },
+  "mixins": [
+    "worldplugins.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
